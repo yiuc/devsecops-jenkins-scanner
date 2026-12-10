@@ -3,6 +3,6 @@ Jinja2>=2.5
 jpath>=1.1
 ensure>=0.1.6
 requests>=2.0.0
-urllib3==1.26.18
+urllib3==2.8.0
 six==1.16.0
 selenium<4
